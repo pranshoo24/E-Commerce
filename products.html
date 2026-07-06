@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Products | ShopSphere</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/products.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ========================================= -->
+    <!-- HEADER -->
+    <!-- ========================================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    ShopSphere
+                </a>
+            </div>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search Products...">
+
+                <button id="searchBtn">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                </button>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="products.html">Products</a></li>
+
+                <li><a href="cart.html">Cart</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+            <div class="nav-icons">
+
+                <a href="wishlist.html">
+
+                    <i class="fa-regular fa-heart"></i>
+
+                </a>
+
+                <a href="cart.html">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    <span class="cart-count">0</span>
+
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- ========================================= -->
+    <!-- PAGE HEADER -->
+    <!-- ========================================= -->
+
+    <section class="page-header">
+
+        <h1>Our Products</h1>
+
+        <p>
+
+            Explore our premium collection.
+
+        </p>
+
+    </section>
+    <!-- ========================================= -->
+<!-- PRODUCTS SECTION START -->
+<!-- ========================================= -->
+
+<section class="products-page">
+
+    <!-- Sidebar -->
+
+    <aside class="filter-sidebar">
+
+        <h2>Filters</h2>
+
+        <!-- Category -->
+
+        <div class="filter-group">
+
+            <h3>Category</h3>
+
+            <label><input type="checkbox"> Mobiles</label>
+            <label><input type="checkbox"> Laptops</label>
+            <label><input type="checkbox"> Fashion</label>
+            <label><input type="checkbox"> Gaming</label>
+            <label><input type="checkbox"> Accessories</label>
+
+        </div>
+
+        <!-- Price -->
+
+        <div class="filter-group">
+
+            <h3>Price</h3>
+
+            <input
+                type="range"
+                min="1000"
+                max="100000"
+                value="50000">
+
+            <p>
+    Up to ₹
+    <span id="priceValue">50000</span>
+</p>
+
+        </div>
+
+        <!-- Rating -->
+
+        <div class="filter-group">
+
+            <h3>Rating</h3>
+
+            <label><input type="radio" name="rating"> 4★ & Above</label>
+            <label><input type="radio" name="rating"> 3★ & Above</label>
+            <label><input type="radio" name="rating"> 2★ & Above</label>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- Product Area -->
+
+    <div class="products-content">
+
+        <!-- Top Bar -->
+
+        <div class="products-topbar">
+
+            <h2>All Products</h2>
+
+            <select id="sortProducts">
+
+                <option>Sort By</option>
+
+                <option>Price : Low to High</option>
+
+                <option>Price : High to Low</option>
+
+                <option>Newest</option>
+
+                <option>Popularity</option>
+
+            </select>
+
+        </div>
+
+
+
+        <!-- Products Grid -->
+
+        <div
+            class="products-grid"
+            id="productsGrid">
+
+            <!-- Products will come from JavaScript -->
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- PRODUCTS SECTION END -->
+<!-- ========================================= -->
+
+
+
+<!-- ========================================= -->
+<!-- JAVASCRIPT -->
+<!-- ========================================= -->
+
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ========================================= -->
+    <!-- BASIC META TAGS -->
+    <!-- ========================================= -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ========================================= -->
+    <!-- WEBSITE TITLE -->
+    <!-- ========================================= -->
+    <title>ShopSphere | Modern E-Commerce Website</title>
+
+    <!-- ========================================= -->
+    <!-- CSS FILES -->
+    <!-- ========================================= -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <!-- ========================================= -->
+    <!-- FONT AWESOME -->
+    <!-- ========================================= -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- ========================================= -->
+    <!-- GOOGLE FONT -->
+    <!-- ========================================= -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ========================================= -->
+    <!-- HEADER START -->
+    <!-- ========================================= -->
+
+    <header>
+
+        <!-- Navigation -->
+
+        <nav class="navbar">
+
+            <!-- Logo -->
+
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    ShopSphere
+                </a>
+            </div>
+
+            <!-- Search Box -->
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    placeholder="Search products...">
+
+                <button>
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                </button>
+
+            </div>
+
+            <!-- Navigation Menu -->
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="products.html">Products</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+            <!-- Right Icons -->
+
+            <div class="nav-icons">
+
+                <a href="wishlist.html">
+
+                    <i class="fa-regular fa-heart"></i>
+
+                </a>
+
+                <a href="cart.html">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    <span class="cart-count">0</span>
+
+                </a>
+
+                <a href="login.html" id="userIcon">
+
+    <i class="fa-regular fa-user"></i>
+
+</a>
+
+<a href="#" id="logoutBtn" style="display: none; margin-left: 15px;">
+
+    <i class="fa-solid fa-right-from-bracket"></i>
+
+</a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- ========================================= -->
+    <!-- HEADER END -->
+    <!-- ========================================= -->
+
+
+
+    <!-- ========================================= -->
+    <!-- HERO SECTION -->
+    <!-- ========================================= -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+
+                Welcome to ShopSphere
+
+            </span>
+
+            <h1>
+
+                Discover Amazing Products
+
+                <br>
+
+                At Best Prices
+
+            </h1>
+
+            <p>
+
+                Shop the latest fashion, electronics,
+                accessories and much more with exclusive
+                discounts and premium quality.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a
+                    href="products.html"
+                    class="btn shop-btn">
+
+                    Shop Now
+
+                </a>
+
+                <a
+                    href="about.html"
+                    class="btn learn-btn">
+
+                    Learn More
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                src="assets/images/banners/hero.png"
+                alt="Hero Image">
+
+        </div>
+
+    </section>
+
+    <!-- ========================================= -->
+    <!-- HERO SECTION END -->
+    <!-- ========================================= -->
+
+    <!-- ========================================= -->
+    <!-- CATEGORIES SECTION START -->
+    <!-- ========================================= -->
+
+    <section class="categories">
+
+        <div class="section-header">
+            <h2>Shop by Category</h2>
+            <p>Choose your favorite category</p>
+        </div>
+
+        <div class="category-container">
+
+            <div class="category-card">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <h3>Mobiles</h3>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-laptop"></i>
+                <h3>Laptops</h3>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-shirt"></i>
+                <h3>Fashion</h3>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-headphones"></i>
+                <h3>Accessories</h3>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-couch"></i>
+                <h3>Furniture</h3>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-gamepad"></i>
+                <h3>Gaming</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================================= -->
+    <!-- CATEGORIES SECTION END -->
+    <!-- ========================================= -->
+
+
+
+
+
+    <!-- ========================================= -->
+    <!-- FEATURED PRODUCTS START -->
+    <!-- ========================================= -->
+
+    <section class="featured-products">
+
+        <div class="section-header">
+
+            <h2>Featured Products</h2>
+
+            <p>Best selling products this week</p>
+
+        </div>
+
+        <div class="products-grid">
+
+            <!-- Product 1 -->
+
+            <div class="product-card">
+
+                <span class="badge">-25%</span>
+
+                <img src="assets/images/products/headphone.png"
+                    alt="Headphone">
+
+                <div class="product-info">
+
+                    <h3>Wireless Headphone</h3>
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+
+                        <span>(4.5)</span>
+
+                    </div>
+
+                    <div class="price">
+
+                        <span class="new-price">₹2,999</span>
+
+                        <span class="old-price">₹3,999</span>
+
+                    </div>
+
+                    <button class="product-btn">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Product 2 -->
+
+            <div class="product-card">
+
+                <span class="badge">New</span>
+
+                <img src="assets/images/products/watch.png"
+                    alt="Watch">
+
+                <div class="product-info">
+
+                    <h3>Smart Watch</h3>
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+
+                        <span>(4.0)</span>
+
+                    </div>
+
+                    <div class="price">
+
+                        <span class="new-price">₹4,499</span>
+
+                        <span class="old-price">₹5,999</span>
+
+                    </div>
+
+                    <button class="product-btn">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Product 3 -->
+
+            <div class="product-card">
+
+                <span class="badge">Hot</span>
+
+                <img src="assets/images/products/shoes.png"
+                    alt="Shoes">
+
+                <div class="product-info">
+
+                    <h3>Running Shoes</h3>
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+
+                        <span>(5.0)</span>
+
+                    </div>
+
+                    <div class="price">
+
+                        <span class="new-price">₹2,199</span>
+
+                        <span class="old-price">₹3,199</span>
+
+                    </div>
+
+                    <button class="product-btn">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Product 4 -->
+
+            <div class="product-card">
+
+                <span class="badge">Sale</span>
+
+                <img src="assets/images/products/laptop.png"
+                    alt="Laptop">
+
+                <div class="product-info">
+
+                    <h3>Gaming Laptop</h3>
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+
+                        <span>(4.8)</span>
+
+                    </div>
+
+                    <div class="price">
+
+                        <span class="new-price">₹69,999</span>
+
+                        <span class="old-price">₹79,999</span>
+
+                    </div>
+
+                    <button class="product-btn">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================================= -->
+    <!-- FEATURED PRODUCTS END -->
+    <!-- ========================================= -->
+
+
+
+
+
+    <!-- ========================================= -->
+    <!-- OFFER BANNER START -->
+    <!-- ========================================= -->
+
+    <section class="offer-banner">
+
+        <div class="offer-content">
+
+            <h2>Big Summer Sale</h2>
+
+            <h3>Up To 70% OFF</h3>
+
+            <p>
+
+                Limited time offer on all premium products.
+
+            </p>
+
+            <a href="products.html" class="btn">
+
+                Shop Deals
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ========================================= -->
+    <!-- OFFER BANNER END -->
+    <!-- ========================================= -->
+
+    <!-- ========================================= -->
+<!-- WHY CHOOSE US START -->
+<!-- ========================================= -->
+
+<section class="why-us">
+
+    <div class="section-header">
+
+        <h2>Why Choose ShopSphere?</h2>
+
+        <p>We provide the best shopping experience.</p>
+
+    </div>
+
+    <div class="why-container">
+
+        <div class="why-card">
+
+            <i class="fa-solid fa-truck-fast"></i>
+
+            <h3>Free Shipping</h3>
+
+            <p>Free delivery on orders above ₹999.</p>
+
+        </div>
+
+        <div class="why-card">
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+            <h3>Secure Payment</h3>
+
+            <p>100% safe and secure payment gateway.</p>
+
+        </div>
+
+        <div class="why-card">
+
+            <i class="fa-solid fa-arrow-rotate-left"></i>
+
+            <h3>Easy Returns</h3>
+
+            <p>7 days easy return policy.</p>
+
+        </div>
+
+        <div class="why-card">
+
+            <i class="fa-solid fa-headset"></i>
+
+            <h3>24/7 Support</h3>
+
+            <p>Our support team is always available.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- WHY CHOOSE US END -->
+<!-- ========================================= -->
+
+
+
+
+
+<!-- ========================================= -->
+<!-- TESTIMONIALS START -->
+<!-- ========================================= -->
+
+<section class="testimonials">
+
+    <div class="section-header">
+
+        <h2>What Our Customers Say</h2>
+
+        <p>Trusted by thousands of happy customers.</p>
+
+    </div>
+
+    <div class="testimonial-container">
+
+        <div class="testimonial-card">
+
+            <img src="assets/images/users/user1.jpg" alt="Customer">
+
+            <h3>Rahul Sharma</h3>
+
+            <p>
+
+                "Amazing quality products and very fast delivery."
+
+            </p>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <img src="assets/images/users/user2.jpg" alt="Customer">
+
+            <h3>Priya Singh</h3>
+
+            <p>
+
+                "The shopping experience is smooth and easy."
+
+            </p>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <img src="assets/images/users/user3.jpg" alt="Customer">
+
+            <h3>Aman Verma</h3>
+
+            <p>
+
+                "Highly recommended! Great discounts and service."
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- TESTIMONIALS END -->
+<!-- ========================================= -->
+
+
+
+
+
+<!-- ========================================= -->
+<!-- NEWSLETTER START -->
+<!-- ========================================= -->
+
+<section class="newsletter">
+
+    <h2>Subscribe to Our Newsletter</h2>
+
+    <p>
+
+        Get the latest offers, discounts and updates.
+
+    </p>
+
+    <form class="newsletter-form">
+
+        <input
+            type="email"
+            placeholder="Enter your email">
+
+        <button type="submit">
+
+            Subscribe
+
+        </button>
+
+    </form>
+
+</section>
+
+<!-- ========================================= -->
+<!-- NEWSLETTER END -->
+<!-- ========================================= -->
+
+
+
+
+
+<!-- ========================================= -->
+<!-- FOOTER START -->
+<!-- ========================================= -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+
+            <h3>ShopSphere</h3>
+
+            <p>
+
+                Your trusted online shopping destination.
+
+            </p>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Customer Support</h3>
+
+            <a href="#">FAQ</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Follow Us</h3>
+
+            <div class="social-icons">
+
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+
+        <p>
+
+            © 2026 ShopSphere. All Rights Reserved.
+
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- ========================================= -->
+<!-- FOOTER END -->
+<!-- ========================================= -->
+
+    <!-- JavaScript -->
+ <script src="assets/js/app.js"></script>
+ <script type="module" src="assets/js/auth.js"></script>
+   
+
+</body>
+
+</html>

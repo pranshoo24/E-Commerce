@@ -1,0 +1,237 @@
+/* =======================================================
+   ShopSphere Responsive Styles
+========================================================== */
+
+/* ===========================
+   Large Laptop
+=========================== */
+
+@media (max-width:1200px){
+
+    .navbar{
+
+        padding:18px 5%;
+
+    }
+
+    section{
+
+        padding:80px 5%;
+
+    }
+
+}
+
+
+
+/* ===========================
+   Laptop
+=========================== */
+
+@media (max-width:992px){
+
+    .hero{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .hero-content{
+
+        order:2;
+
+    }
+
+    .hero-image{
+
+        order:1;
+
+    }
+
+    .hero-content h1{
+
+        font-size:48px;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+    }
+
+    .search-box{
+
+        width:300px;
+
+    }
+
+}
+
+
+
+/* ===========================
+   Tablet
+=========================== */
+
+@media (max-width:768px){
+
+    .navbar{
+
+        flex-wrap:wrap;
+
+        gap:20px;
+
+    }
+
+    .logo{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    .search-box{
+
+        width:100%;
+
+    }
+
+    .nav-links{
+
+        width:100%;
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+        gap:20px;
+
+    }
+
+    .nav-icons{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+    .hero{
+
+        padding-top:180px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:40px;
+
+    }
+
+    .hero-content p{
+
+        font-size:16px;
+
+    }
+
+    .section-header h2{
+
+        font-size:34px;
+
+    }
+
+    .offer-content h3{
+
+        font-size:42px;
+
+    }
+
+}
+
+
+
+/* ===========================
+   Mobile
+=========================== */
+
+@media (max-width:576px){
+
+    .hero{
+
+        gap:40px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:32px;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    .newsletter-form{
+
+        flex-direction:column;
+
+    }
+
+    .newsletter-form input{
+
+        width:100%;
+
+    }
+
+    .newsletter-form button{
+
+        width:100%;
+
+    }
+
+    .offer-content h2{
+
+        font-size:26px;
+
+    }
+
+    .offer-content h3{
+
+        font-size:34px;
+
+    }
+
+    .section-header h2{
+
+        font-size:28px;
+
+    }
+
+    .footer-container{
+
+        text-align:center;
+
+    }
+
+    .social-icons{
+
+        justify-content:center;
+
+    }
+
+}
